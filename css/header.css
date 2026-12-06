@@ -1,0 +1,317 @@
+.site-header {
+    position: relative;
+    z-index: 5;
+    height: 108px;
+    padding-top: 46px;
+}
+
+.site-header__inner {
+    display: flex;
+    min-height: 62px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.brand {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 13px;
+    text-decoration: none;
+}
+
+.brand img {
+    width: 31px;
+    height: 29px;
+    object-fit: contain;
+}
+
+.brand span {
+    color: #000;
+    font-size: clamp(20px, 2.08vw, 40px);
+    font-weight: 900;
+    letter-spacing: 0.03em;
+    line-height: 1;
+}
+
+.primary-navigation {
+    margin-left: auto;
+}
+
+.primary-navigation ul {
+    display: flex;
+    align-items: center;
+    gap: clamp(22px, 3.38vw, 65px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.primary-navigation a:not(.button) {
+    color: #242323;
+    font-size: clamp(13px, 1.15vw, 22px);
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.primary-navigation a:not(.button):hover {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.primary-navigation .button--signup {
+    min-width: 134px;
+    min-height: 62px;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-size: clamp(15px, 1.25vw, 24px);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    white-space: nowrap;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.brands {
+    min-height: 186px;
+    margin-top: 63px;
+    background: var(--color-yellow);
+}
+
+.brands__inner {
+    display: flex;
+    width: min(1578px, calc(100% - 100px));
+    min-height: 186px;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(22px, 4vw, 76px);
+    margin-inline: auto;
+}
+
+.brands__logo {
+    flex: 0 1 auto;
+    max-width: 235px;
+    max-height: 71px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.brands__logo--hm {
+    width: 118px;
+}
+
+.brands__logo--obey {
+    width: 150px;
+}
+
+.brands__logo--shopify {
+    width: 176px;
+}
+
+.brands__logo--lacoste {
+    width: 235px;
+}
+
+.brands__logo--levis {
+    width: 127px;
+}
+
+.brands__logo--amazon {
+    width: 166px;
+}
+
+@media (max-width: 1200px) {
+    .site-header {
+        height: clamp(58px, 5.625vw, 108px);
+        padding-top: clamp(24px, 2.4vw, 46px);
+    }
+
+    .site-header__inner {
+        min-height: clamp(34px, 3.23vw, 62px);
+    }
+
+    .primary-navigation ul {
+        gap: clamp(18px, 3.38vw, 65px);
+    }
+
+    .primary-navigation .button--signup {
+        min-width: clamp(72px, 6.98vw, 134px);
+        min-height: clamp(34px, 3.23vw, 62px);
+    }
+
+    .brands {
+        min-height: clamp(96px, 9.69vw, 186px);
+        margin-top: clamp(32px, 3.28vw, 63px);
+    }
+
+    .brands__inner {
+        min-height: clamp(96px, 9.69vw, 186px);
+        gap: clamp(14px, 1.8vw, 22px);
+    }
+
+    .brands__logo--hm {
+        width: clamp(48px, 6.15vw, 118px);
+    }
+
+    .brands__logo--obey {
+        width: clamp(60px, 7.82vw, 150px);
+    }
+
+    .brands__logo--shopify {
+        width: clamp(70px, 9.17vw, 176px);
+    }
+
+    .brands__logo--lacoste {
+        width: clamp(94px, 12.24vw, 235px);
+    }
+
+    .brands__logo--levis {
+        width: clamp(50px, 6.62vw, 127px);
+    }
+
+    .brands__logo--amazon {
+        width: clamp(66px, 8.65vw, 166px);
+    }
+}
+
+@media (max-width: 760px) {
+    .site-header {
+        height: 76px;
+        padding-top: 12px;
+    }
+
+    .site-header__inner {
+        min-height: 58px;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand img {
+        width: 26px;
+        height: 25px;
+    }
+
+    .brand span {
+        font-size: 26px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 10px 12px;
+        border: 1px solid #191818;
+        border-radius: 7px;
+        background: #fff;
+        color: #191818;
+        cursor: pointer;
+    }
+
+    .menu-toggle__label {
+        font-size: 14px;
+    }
+
+    .menu-toggle__icon,
+    .menu-toggle__icon::before,
+    .menu-toggle__icon::after {
+        display: block;
+        width: 18px;
+        height: 2px;
+        background: currentColor;
+    }
+
+    .menu-toggle__icon {
+        position: relative;
+    }
+
+    .menu-toggle__icon::before,
+    .menu-toggle__icon::after {
+        position: absolute;
+        left: 0;
+        content: "";
+    }
+
+    .menu-toggle__icon::before {
+        top: -6px;
+    }
+
+    .menu-toggle__icon::after {
+        top: 6px;
+    }
+
+    .primary-navigation {
+        position: absolute;
+        top: calc(100% - 2px);
+        right: 18px;
+        left: 18px;
+        display: none;
+        padding: 18px;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        background: #fff;
+        box-shadow: 0 12px 28px rgb(0 0 0 / 10%);
+    }
+
+    .primary-navigation.is-open {
+        display: block;
+    }
+
+    .primary-navigation ul {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .primary-navigation li a:not(.button) {
+        display: block;
+        padding: 12px 8px;
+        font-size: 15px;
+    }
+
+    .primary-navigation .button--signup {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .brands {
+        min-height: 0;
+        margin-top: 36px;
+        padding: 18px 0;
+    }
+
+    .brands__inner {
+        display: grid;
+        width: calc(100% - 40px);
+        min-height: 0;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        justify-items: center;
+        gap: 18px 24px;
+    }
+
+    .brands__logo {
+        max-width: 100%;
+        max-height: 44px;
+    }
+
+    .brands__logo--hm,
+    .brands__logo--obey,
+    .brands__logo--shopify,
+    .brands__logo--lacoste,
+    .brands__logo--levis,
+    .brands__logo--amazon {
+        width: min(100%, 115px);
+    }
+}
+
+@media (max-width: 420px) {
+    .brands__inner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
